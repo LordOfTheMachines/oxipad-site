@@ -3,36 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy of Oxipad, the code editor for Android: your code stays on your phone, and we receive only the problem reports you send yourself.">
+<meta name="color-scheme" content="light dark">
 <title>Oxipad privacy policy</title>
 <style>
-body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; color: #222; background: #fafafa; }
-h1 { font-size: 1.7rem; margin: 0 0 1rem; }
-ul { padding-left: 1.3rem; } li { margin: 0.4rem 0; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #181818; } a { color: #7ab8ff; } }
+:root { --page: #f8f8f8; --card: #fff; --text: #24262b; --soft: #5b606b; --line: #e3e3e3; --accent: #a84f0b; }
+@media (prefers-color-scheme: dark) { :root { --page: #17181b; --card: #1f2126; --text: #e4e4e4; --soft: #a3a8b3; --line: #33363d; --accent: #f0a35e; } }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.2rem 1.2rem 3rem; }
+header { display: flex; align-items: center; gap: 1rem; }
+header svg { width: 60px; height: 60px; flex: none; }
+h1 { font-size: 1.65rem; line-height: 1.2; margin: 0; }
+.date { color: var(--soft); font-size: .92rem; margin: .25rem 0 0; }
+h2 { font-size: 1.22rem; line-height: 1.35; margin: 2.4rem 0 .6rem; padding-top: 1.6rem; border-top: 1px solid var(--line); scroll-margin-top: .5rem; }
+h3 { font-size: 1.02rem; margin: 1.3rem 0 .3rem; }
+p { margin: 0 0 .9rem; }
+p, li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word; }
+header p, nav li { text-align: left; }
+ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+li::marker { color: var(--accent); }
+a { color: var(--accent); text-underline-offset: .15em; }
+.short { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem .5rem; margin: 1.6rem 0; }
+.short h2 { margin: 0 0 .5rem; padding: 0; border: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 0; }
+nav a { display: block; padding: .5rem 0; text-decoration: none; }
+footer { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .92rem; }
 </style>
 </head>
 <body>
+<main>
+<header>
+<svg viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2f3a"/><stop offset="1" stop-color="#15171d"/></linearGradient><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#e2672e"/></linearGradient></defs><rect width="1024" height="1024" rx="224" fill="url(#bg)"/><circle cx="512" cy="512" r="270" fill="none" stroke="url(#ring)" stroke-width="96"/><rect x="396" y="392" width="44" height="240" rx="22" fill="#f4f1ea"/><rect x="476" y="592" width="160" height="40" rx="20" fill="#f4f1ea" opacity=".55"/></svg>
+<div>
 <h1>Oxipad privacy policy</h1>
-<p>Last updated: 25 December 2026</p>
-<p>Oxipad is a code editor for Android made by Mehmet GİLİK.</p>
-<p><strong>What we collect:</strong> Only problem reports that you send yourself. Oxipad has no account, no analytics, no advertising and no automatic crash reporting.</p>
-<p><strong>Problem reports:</strong> In "Report a problem" you see the whole text before anything is sent, and you can change it. It holds what you write, the phone's model and Android version, memory, storage and battery state, Oxipad's version, the names and versions of your extensions, Oxipad's running programs, and errors and warnings from Oxipad's own log. Keys, e-mail addresses and file names are taken out of the errors. It holds no files, no chats and no account. It is sent only when you press Send, encrypted, to our server at oxipad-reports.giltec.com.tr, which runs at Cloudflare. We use it only to find and repair faults, share it with nobody, and delete it after 180 days. Your internet address is not kept with a report; to stop misuse, a code made from it is kept for the day only. To have a report deleted earlier, write to us with its number.</p>
-<p><strong>Your files:</strong> The files you open and the code you write stay on your device. Oxipad reads and writes the folders you open in it so that it can edit, build and run your projects.</p>
-<p><strong>When Oxipad uses the internet:</strong> Only when you ask it to:</p>
+<p class="date">Last updated: 25 December 2026</p>
+</div>
+</header>
+
+<section class="short">
+<h2>In short</h2>
 <ul>
-<li>When you browse or install extensions, Oxipad downloads them from the Open VSX registry (open-vsx.org), which has its own privacy policy.</li>
-<li>When you clone, pull or push a Git repository, Oxipad connects to the Git server you entered and sends or receives what you asked for. That server's own privacy policy applies.</li>
-<li>When you sign in to GitHub, Oxipad uses GitHub's device sign-in: you approve Oxipad on github.com, and GitHub gives Oxipad an access key. The key stays on your device, in Oxipad's private folder, and is sent only to GitHub, for the Git actions you start. Signing out in Oxipad removes it; you can also revoke it on GitHub under Settings &gt; Applications.</li>
-<li>When you install packages in the terminal (npm, pip, cargo), the tool downloads them from its public registry (npmjs.com, pypi.org, crates.io).</li>
-<li>When you use ssh, scp or sftp, Oxipad connects to the server you named. Your SSH keys stay in Oxipad's folder on your device.</li>
-<li>If you choose to add a language or a tool later, Google Play downloads it.</li>
-<li>If you choose to add Claude Code, an AI coding tool made by Anthropic, and use it, it sends what you type and the parts of your project it works with to Anthropic, or to the AI provider you set up in it. You sign in with your own account or key, and that company's own terms and privacy policy apply (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>). We receive none of it. Claude Code is optional: Oxipad works without it.</li>
-<li>If you choose to add OpenCode, an open source AI coding tool, and use it, it sends what you type and the parts of your project it works with to the AI provider you connect in it, with your own key or account. That provider's terms and privacy policy apply. We receive none of it. OpenCode is optional too.</li>
+<li>Your files and your code stay on your phone. We never receive them.</li>
+<li>Oxipad has no account of its own, no analytics and no advertising.</li>
+<li>We receive only the problem reports that you send yourself. You see the whole text first, and we delete it after 180 days.</li>
+<li>Services you choose to use, such as GitHub or an AI assistant, get what you send them, under their own rules.</li>
 </ul>
-<p><strong>Subscription:</strong> On Google Play, Oxipad's full features need a subscription. You buy and manage it through Google Play, which handles the payment under Google's own privacy policy. Oxipad never sees your payment details. On your device, Oxipad asks Google Play whether your Google account has an active Oxipad subscription; the answer stays on your device and is not sent to us. An access code, if you were given one, is checked on your device only.</p>
-<p><strong>Permissions:</strong> All files access lets Oxipad open project folders anywhere in your storage. Network access is used only for the actions above.</p>
-<p><strong>Children:</strong> Oxipad is not directed at children.</p>
-<p><strong>Changes:</strong> If this policy changes, the new version will be posted at this address with a new date.</p>
-<p><strong>Contact:</strong> gilikmehmet@gmail.com</p>
+</section>
+
+<p>Oxipad is a code editor for Android, made by Mehmet GİLİK. This policy explains what happens to your data when you use it. “We” means the maker of Oxipad.</p>
+
+<nav aria-label="Contents">
+<ul>
+<li><a href="#files">Your files stay on your phone</a></li>
+<li><a href="#reports">We receive only the reports you send</a></li>
+<li><a href="#internet">When Oxipad uses the internet</a></li>
+<li><a href="#ai">AI assistants are your choice</a></li>
+<li><a href="#extensions">Extensions are made by others</a></li>
+<li><a href="#subscription">Google Play handles payments</a></li>
+<li><a href="#permissions">What the permissions are for</a></li>
+<li><a href="#security">How data is protected and deleted</a></li>
+<li><a href="#contact">Children, changes and contact</a></li>
+</ul>
+</nav>
+
+<h2 id="files">Your files stay on your phone</h2>
+<p>Oxipad reads and writes the folders you open in it, so that it can edit, build and run your projects. The files you open and the code you write stay on your device unless you send them somewhere yourself, for example with Git.</p>
+
+<h2 id="reports">We receive only the reports you send</h2>
+<p>If something goes wrong, you can write to us with “Report a problem”. You see the whole text before anything is sent, and you can change it. There is no automatic crash reporting.</p>
+<h3>What a report holds</h3>
+<ul>
+<li>what you write yourself;</li>
+<li>the phone's model and Android version, and its memory, storage and battery state;</li>
+<li>Oxipad's version, and the names and versions of your extensions;</li>
+<li>Oxipad's running programs and how earlier ones ended;</li>
+<li>errors and warnings from Oxipad's own log. Keys, e-mail addresses and file names are taken out of them.</li>
+</ul>
+<p>A report holds no files, no chats and no account.</p>
+<h3>What happens to it</h3>
+<p>It is sent only when you press Send, encrypted, to our server at oxipad-reports.giltec.com.tr, which runs at Cloudflare. We use it only to find and repair faults, and we share it with nobody else. Your internet address is not kept with a report. To stop misuse, a code made from it is kept for the day only.</p>
+<p>We delete reports after 180 days. To have yours deleted earlier, write to us with its number.</p>
+
+<h2 id="internet">When Oxipad uses the internet</h2>
+<p>Most connections happen because you start something. Oxipad also looks for updates to the extensions you installed by itself. We receive nothing from any of these connections.</p>
+<ul>
+<li><strong>Extensions:</strong> the list, downloads and updates come from the Open VSX registry (open-vsx.org), which has its own privacy policy.</li>
+<li><strong>Git:</strong> when you clone, pull or push, Oxipad connects to the Git server you entered. That server's own privacy policy applies.</li>
+<li><strong>GitHub sign-in:</strong> you approve Oxipad on github.com, and GitHub gives Oxipad an access key. The key stays in Oxipad's private folder on your device and is sent only to GitHub. Signing out in Oxipad removes it. You can also revoke it on GitHub under Settings &gt; Applications.</li>
+<li><strong>Packages:</strong> tools such as npm, pip and cargo download packages from their public registries, for example npmjs.com, pypi.org and crates.io.</li>
+<li><strong>SSH:</strong> ssh, scp and sftp connect to the server you name. Your SSH keys stay in Oxipad's folder on your device.</li>
+<li><strong>Languages and tools:</strong> in the Google Play version, Google Play downloads the ones you choose to add.</li>
+</ul>
+
+<h2 id="ai">AI assistants are your choice</h2>
+<p>Oxipad works without them. If you add one and use it, it sends what you type, and the parts of your project it works with, to the company behind it. We receive none of it.</p>
+<ul>
+<li><strong>Claude Code</strong> is made by Anthropic. It sends this data to Anthropic, or to the AI provider you set up in it. You sign in with your own account or key, and that company's terms and privacy policy apply (<a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>).</li>
+<li><strong>OpenCode</strong> is open source. It sends this data to the AI provider you connect, with your own key or account. That provider's terms and privacy policy apply.</li>
+</ul>
+
+<h2 id="extensions">Extensions are made by others</h2>
+<p>An extension you install is a program by another maker. It can read the projects you open and use the internet, and its maker's privacy policy applies. Install only extensions you trust. You can remove them at any time.</p>
+
+<h2 id="subscription">Google Play handles payments</h2>
+<p>On Google Play, Oxipad's full features need a subscription. You buy and manage it through Google Play, under Google's own privacy policy. Oxipad never sees your payment details. On your device, Oxipad asks Google Play whether your Google account has an active Oxipad subscription. The answer stays on your device. An access code, if you were given one, is checked on your device only.</p>
+
+<h2 id="permissions">What the permissions are for</h2>
+<ul>
+<li><strong>All files access</strong> lets you open project folders anywhere in your phone's storage.</li>
+<li><strong>Internet access</strong> is used for the connections described on this page.</li>
+<li><strong>Notifications</strong> show that terminals and programs are still running while Oxipad is in the background.</li>
+</ul>
+
+<h2 id="security">How data is protected and deleted</h2>
+<p>Sign-ins and settings are kept in Oxipad's private folder, which Android closes to other apps. Problem reports travel encrypted, and only the maker of Oxipad can open them.</p>
+<p>Uninstalling Oxipad deletes its private folder, with its settings, sign-ins and any project you keep inside it. Projects in your phone's shared storage stay where they are.</p>
+
+<h2 id="contact">Children, changes and contact</h2>
+<p>Oxipad is not directed at children.</p>
+<p>If this policy changes, the new version will be posted at this address with a new date.</p>
+<p>Questions about your privacy, or a report you want deleted? Write to <a href="mailto:gilikmehmet@gmail.com">gilikmehmet@gmail.com</a>.</p>
+
+<footer>Oxipad is not made by or affiliated with Microsoft, Anthropic, GitHub or Google.</footer>
+</main>
 </body>
 </html>
